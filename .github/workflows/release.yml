@@ -72,7 +72,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: pnpm/action-setup@v6.1.0
+      - uses: pnpm/action-setup@v6.1.1
 
       - uses: actions/setup-node@v7
         with:
@@ -88,7 +88,7 @@ jobs:
           path: packages
 
       - name: Create release PR or publish
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           version-script: pnpm run version-packages
